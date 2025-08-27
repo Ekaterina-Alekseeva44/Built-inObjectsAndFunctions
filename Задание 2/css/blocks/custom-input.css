@@ -1,0 +1,25 @@
+.custom-input {
+    height: 100%;
+}
+
+.custom-input__field {
+    border: 1px solid rgb(209, 209, 209);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgb(15, 15, 15);
+    border-radius: 5px;
+    text-transform: uppercase;
+    padding: 5px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.custom-input__field::placeholder {
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    color: rgb(131, 131, 131);
+}

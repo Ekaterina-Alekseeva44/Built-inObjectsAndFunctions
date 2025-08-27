@@ -1,0 +1,45 @@
+.form {
+    width: 280px;
+    min-height: 50px;
+    background-color: white;
+    border: 1px solid rgb(208, 208, 208);
+    border-radius: 8px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 9px;
+    padding: 9px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form__btn {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 22px;
+    background-color: rgb(99, 132, 254);
+    color: black;
+    padding: 4px;
+    width: 100%;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    height: 100%;
+    text-align: center;
+    cursor: pointer;
+}
+
+.form__btn:hover {
+    color: white;
+}
+
+
+.promocode__text {
+    color: green;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 14px;
+    display: none;
+}
